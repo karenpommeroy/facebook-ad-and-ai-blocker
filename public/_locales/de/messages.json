@@ -1,0 +1,82 @@
+{
+    "appName": {
+        "message": "Facebook Ad and AI Blocker",
+        "description": "Name der Anwendung"
+    },
+    "appDescription": {
+        "message": "Mit dieser Erweiterung kann jedes Element einer Website im Handumdrehen entfernt oder seine Transparenz geändert werden.",
+        "description": "Beschreibung der Erweiterung, die im Web Store angezeigt wird"
+    },
+    "enabled": {
+        "message": "Aktiviert",
+        "description": "Beschriftung des Kontrollkästchens zum Aktivieren"
+    },
+    "hideSponsoredPosts": {
+        "message": "Gesponserte Inhalte ausblenden",
+        "description": "Beschriftung des Kontrollkästchens zum Ausblenden gesponserter Inhalte"
+    },
+    "hideAiGeneratedPosts": {
+        "message": "KI-generierte Inhalte ausblenden",
+        "description": "Beschriftung des Kontrollkästchens zum Ausblenden KI-generierter Inhalte"
+    },
+    "scrollThrottle": {
+        "message": "Scroll-Drosselung",
+        "description": "Beschriftung des Schiebereglers für die Scroll-Drosselung"
+    },
+    "enableInSections": {
+        "message": "Blockieren aktivieren in",
+        "description": "Beschriftung für die Aktivierung pro Bereich"
+    },
+    "newsFeed": {
+        "message": "News-Feed",
+        "description": "Beschriftung des Kontrollkästchens für den News-Feed"
+    },
+    "search": {
+        "message": "Suche",
+        "description": "Beschriftung des Kontrollkästchens für die Suche"
+    },
+    "groups": {
+        "message": "Gruppen",
+        "description": "Beschriftung des Kontrollkästchens für Gruppen"
+    },
+    "reels": {
+        "message": "Reels",
+        "description": "Beschriftung des Kontrollkästchens für Reels"
+    },
+    "currentSessionBlocked": {
+        "message": "In der aktuellen Sitzung blockiert",
+        "description": "Beschriftung der Überschrift für die aktuelle Sitzung"
+    },
+    "totalBlocked": {
+        "message": "Insgesamt blockiert",
+        "description": "Beschriftung der Überschrift für die Gesamtzahl"
+    },
+    "aiGeneratedItems": {
+        "message": "KI-Inhalte",
+        "description": "Beschriftung der Anzahl blockierter KI-generierter Beiträge"
+    },
+    "sponsoredItems": {
+        "message": "Gesponserte Anzeigen",
+        "description": "Beschriftung der Anzahl blockierter gesponserter Beiträge"
+    },
+    "settings": {
+        "message": "Einstellungen",
+        "description": "Beschriftung der Schaltfläche zum Öffnen der Erweiterungseinstellungen"
+    },
+    "back": {
+        "message": "Zurück",
+        "description": "Beschriftung der Schaltfläche zum Schließen der Erweiterungseinstellungen"
+    },
+    "customLabels": {
+        "message": "Benutzerdefinierte Bezeichnungen",
+        "description": "Beschriftung des Abschnitts für benutzerdefinierte Bezeichnungen"
+    },
+    "adLabels": {
+        "message": "Werbekennzeichnungen",
+        "description": "Beschriftung des Textfelds für Kennzeichnungen gesponserter Inhalte"
+    },
+    "aiLabels": {
+        "message": "KI-Kennzeichnungen",
+        "description": "Beschriftung des Textfelds für Kennzeichnungen von KI-Inhalten"
+    }
+}

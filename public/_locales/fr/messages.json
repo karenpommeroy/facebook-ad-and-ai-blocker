@@ -1,0 +1,82 @@
+{
+    "appName": {
+        "message": "Facebook Ad and AI Blocker",
+        "description": "Nom de l'application"
+    },
+    "appDescription": {
+        "message": "Cette extension permet de supprimer ou de modifier à la volée la transparence de n'importe quel élément d'un site web.",
+        "description": "Description de l'extension affichée dans la boutique en ligne"
+    },
+    "enabled": {
+        "message": "Activé",
+        "description": "Libellé de la case à cocher d'activation"
+    },
+    "hideSponsoredPosts": {
+        "message": "Masquer le contenu sponsorisé",
+        "description": "Libellé de la case à cocher pour masquer le contenu sponsorisé"
+    },
+    "hideAiGeneratedPosts": {
+        "message": "Masquer le contenu généré par l'IA",
+        "description": "Libellé de la case à cocher pour masquer le contenu généré par l'IA"
+    },
+    "scrollThrottle": {
+        "message": "Limitation du défilement",
+        "description": "Libellé du curseur de limitation du défilement"
+    },
+    "enableInSections": {
+        "message": "Activer le blocage dans",
+        "description": "Libellé de l'activation par section"
+    },
+    "newsFeed": {
+        "message": "Fil d'actualité",
+        "description": "Libellé de la case à cocher du fil d'actualité"
+    },
+    "search": {
+        "message": "Recherche",
+        "description": "Libellé de la case à cocher de la recherche"
+    },
+    "groups": {
+        "message": "Groupes",
+        "description": "Libellé de la case à cocher des groupes"
+    },
+    "reels": {
+        "message": "Reels",
+        "description": "Libellé de la case à cocher des reels"
+    },
+    "currentSessionBlocked": {
+        "message": "Bloqués pendant la session en cours",
+        "description": "Libellé de l'en-tête de la session en cours"
+    },
+    "totalBlocked": {
+        "message": "Total des éléments bloqués",
+        "description": "Libellé de l'en-tête du total"
+    },
+    "aiGeneratedItems": {
+        "message": "Contenu IA",
+        "description": "Libellé du compteur de publications générées par l'IA bloquées"
+    },
+    "sponsoredItems": {
+        "message": "Publicités sponsorisées",
+        "description": "Libellé du compteur de publications sponsorisées bloquées"
+    },
+    "settings": {
+        "message": "Paramètres",
+        "description": "Libellé du bouton d'ouverture des paramètres de l'extension"
+    },
+    "back": {
+        "message": "Retour",
+        "description": "Libellé du bouton de fermeture des paramètres de l'extension"
+    },
+    "customLabels": {
+        "message": "Libellés personnalisés",
+        "description": "Libellé de la section des libellés personnalisés"
+    },
+    "adLabels": {
+        "message": "Libellés publicitaires",
+        "description": "Libellé du champ de texte des libellés de contenu sponsorisé"
+    },
+    "aiLabels": {
+        "message": "Libellés IA",
+        "description": "Libellé du champ de texte des libellés de contenu IA"
+    }
+}

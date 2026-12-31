@@ -1,0 +1,82 @@
+{
+    "appName": {
+        "message": "Facebook Ad and AI Blocker",
+        "description": "ऐप्लिकेशन का नाम"
+    },
+    "appDescription": {
+        "message": "इस एक्सटेंशन से आप किसी भी वेबसाइट के किसी भी एलिमेंट को तुरंत हटा सकते हैं या उसकी पारदर्शिता बदल सकते हैं।",
+        "description": "वेब स्टोर में दिखाया जाने वाला एक्सटेंशन का विवरण"
+    },
+    "enabled": {
+        "message": "चालू",
+        "description": "चालू करने वाले चेकबॉक्स का लेबल"
+    },
+    "hideSponsoredPosts": {
+        "message": "प्रायोजित कॉन्टेंट छिपाएँ",
+        "description": "प्रायोजित कॉन्टेंट छिपाने वाले चेकबॉक्स का लेबल"
+    },
+    "hideAiGeneratedPosts": {
+        "message": "AI से बना कॉन्टेंट छिपाएँ",
+        "description": "AI से बना कॉन्टेंट छिपाने वाले चेकबॉक्स का लेबल"
+    },
+    "scrollThrottle": {
+        "message": "स्क्रॉल थ्रॉटल",
+        "description": "स्क्रॉल थ्रॉटल स्लाइडर का लेबल"
+    },
+    "enableInSections": {
+        "message": "इनमें ब्लॉकिंग चालू करें",
+        "description": "हर सेक्शन के लिए चालू करने का लेबल"
+    },
+    "newsFeed": {
+        "message": "न्यूज़ फ़ीड",
+        "description": "न्यूज़ फ़ीड चेकबॉक्स का लेबल"
+    },
+    "search": {
+        "message": "खोज",
+        "description": "खोज चेकबॉक्स का लेबल"
+    },
+    "groups": {
+        "message": "ग्रुप",
+        "description": "ग्रुप चेकबॉक्स का लेबल"
+    },
+    "reels": {
+        "message": "रील्स",
+        "description": "रील्स चेकबॉक्स का लेबल"
+    },
+    "currentSessionBlocked": {
+        "message": "मौजूदा सेशन में ब्लॉक किए गए",
+        "description": "मौजूदा सेशन के हेडर का लेबल"
+    },
+    "totalBlocked": {
+        "message": "कुल ब्लॉक किए गए",
+        "description": "कुल संख्या के हेडर का लेबल"
+    },
+    "aiGeneratedItems": {
+        "message": "AI कॉन्टेंट",
+        "description": "ब्लॉक की गई AI से बनी पोस्ट की संख्या का लेबल"
+    },
+    "sponsoredItems": {
+        "message": "प्रायोजित विज्ञापन",
+        "description": "ब्लॉक की गई प्रायोजित पोस्ट की संख्या का लेबल"
+    },
+    "settings": {
+        "message": "सेटिंग",
+        "description": "एक्सटेंशन की सेटिंग खोलने वाले बटन का लेबल"
+    },
+    "back": {
+        "message": "वापस",
+        "description": "एक्सटेंशन की सेटिंग बंद करने वाले बटन का लेबल"
+    },
+    "customLabels": {
+        "message": "कस्टम लेबल",
+        "description": "कस्टम लेबल सेक्शन का लेबल"
+    },
+    "adLabels": {
+        "message": "विज्ञापन लेबल",
+        "description": "प्रायोजित कॉन्टेंट के लेबल वाले टेक्स्ट फ़ील्ड का लेबल"
+    },
+    "aiLabels": {
+        "message": "AI लेबल",
+        "description": "AI कॉन्टेंट के लेबल वाले टेक्स्ट फ़ील्ड का लेबल"
+    }
+}

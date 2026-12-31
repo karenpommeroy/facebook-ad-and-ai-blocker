@@ -1,0 +1,82 @@
+{
+    "appName": {
+        "message": "Facebook Ad and AI Blocker",
+        "description": "Nome dell'applicazione"
+    },
+    "appDescription": {
+        "message": "Questa estensione consente di rimuovere o modificare al volo la trasparenza di qualsiasi elemento di un sito web.",
+        "description": "Descrizione dell'estensione mostrata nel web store"
+    },
+    "enabled": {
+        "message": "Attivo",
+        "description": "Etichetta per la casella di attivazione"
+    },
+    "hideSponsoredPosts": {
+        "message": "Nascondi contenuti sponsorizzati",
+        "description": "Etichetta per la casella che nasconde i contenuti sponsorizzati"
+    },
+    "hideAiGeneratedPosts": {
+        "message": "Nascondi contenuti generati dall'IA",
+        "description": "Etichetta per la casella che nasconde i contenuti generati dall'IA"
+    },
+    "scrollThrottle": {
+        "message": "Limitazione dello scorrimento",
+        "description": "Etichetta per il cursore di limitazione dello scorrimento"
+    },
+    "enableInSections": {
+        "message": "Attiva il blocco in",
+        "description": "Etichetta per l'attivazione per sezione"
+    },
+    "newsFeed": {
+        "message": "Notizie",
+        "description": "Etichetta per la casella del feed delle notizie"
+    },
+    "search": {
+        "message": "Ricerca",
+        "description": "Etichetta per la casella della ricerca"
+    },
+    "groups": {
+        "message": "Gruppi",
+        "description": "Etichetta per la casella dei gruppi"
+    },
+    "reels": {
+        "message": "Reels",
+        "description": "Etichetta per la casella dei reels"
+    },
+    "currentSessionBlocked": {
+        "message": "Bloccati nella sessione corrente",
+        "description": "Etichetta per l'intestazione della sessione corrente"
+    },
+    "totalBlocked": {
+        "message": "Totale bloccati",
+        "description": "Etichetta per l'intestazione del totale"
+    },
+    "aiGeneratedItems": {
+        "message": "Contenuti IA",
+        "description": "Etichetta per il conteggio dei post generati dall'IA bloccati"
+    },
+    "sponsoredItems": {
+        "message": "Annunci sponsorizzati",
+        "description": "Etichetta per il conteggio dei post sponsorizzati bloccati"
+    },
+    "settings": {
+        "message": "Impostazioni",
+        "description": "Etichetta per il pulsante che apre le impostazioni dell'estensione"
+    },
+    "back": {
+        "message": "Indietro",
+        "description": "Etichetta per il pulsante che chiude le impostazioni dell'estensione"
+    },
+    "customLabels": {
+        "message": "Etichette personalizzate",
+        "description": "Etichetta per la sezione delle etichette personalizzate"
+    },
+    "adLabels": {
+        "message": "Etichette degli annunci",
+        "description": "Etichetta per il campo di testo delle etichette sponsorizzate"
+    },
+    "aiLabels": {
+        "message": "Etichette IA",
+        "description": "Etichetta per il campo di testo delle etichette dei contenuti IA"
+    }
+}

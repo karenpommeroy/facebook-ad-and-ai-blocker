@@ -1,0 +1,82 @@
+{
+    "appName": {
+        "message": "Facebook Ad and AI Blocker",
+        "description":"Nazwa aplikacji wyświetlana w Web Store"
+    },
+    "appDescription": {
+        "message": "Rozszerzenie pozwala w łatwy sposób usunąć lub zmienić przezroczystość dowolnego elementu na stronie.",
+        "description":"Opis aplikacji wyświetlany w Web Store"
+    },
+    "enabled": {
+        "message": "Włączone",
+        "description":"Etykieta dla checkboxa włączającego rozszerzenie"
+    },
+    "hideSponsoredPosts": {
+        "message": "Ukryj treści reklamowe",
+        "description":"Etykieta dla checkboxa ukrywającego sponsorowane treści"
+    },
+    "hideAiGeneratedPosts": {
+        "message": "Ukryj treści generowane przez AI",
+        "description":"Etykieta dla checkboxa ukrywającego treści generowane przez AI"
+    },
+    "scrollThrottle": {
+        "message": "Próg przewinięcia",
+        "description": "Etykieta dla progu przewinięcia"
+    },
+    "enableInSections": {
+        "message": "Włącz blokowanie dla",
+        "description": "Etykieta wyboru blokowanie dla poszczególnych sekcji"
+    },
+    "newsFeed": {
+        "message": "Aktualności",
+        "description": "Etykieta dla checkboxa aktywacji w aktualnościach"
+    },
+    "search": {
+        "message": "Wyszukiwanie",
+        "description": "Etykieta dla checkboxa aktywacji w wyszukiwaniu"
+    },
+    "groups": {
+        "message": "Grupy",
+        "description": "Etykieta dla checkboxa aktywacji w grupach"
+    },
+    "reels": {
+        "message": "Rolki",
+        "description": "Etykieta dla checkboxa aktywacji w rolkach"
+    },
+    "currentSessionBlocked": {
+        "message": "Zablokowano w bieżącej sesji",
+        "description": "Etykieta dla nagłówka bieżącej sesji"
+    },
+    "totalBlocked": {
+        "message": "Zablokowano łącznie",
+        "description": "Etykieta dla nagłówka łącznej liczby zablokowanych elementów"
+    },
+    "aiGeneratedItems": {
+        "message": "Treści AI",
+        "description": "Etykieta dla liczby zablokowanych postów generowanych przez AI"
+    },
+    "sponsoredItems": {
+        "message": "Treści sponsorowane",
+        "description": "Etykieta dla liczby zablokowanych postów sponsorowanych"
+    },
+    "settings": {
+        "message": "Ustawienia",
+        "description": "Etykieta dla przycisku otwierającego ustawienia rozszerzenia"
+    },
+    "back": {
+        "message": "Powrót",
+        "description": "Etykieta dla przycisku zamykającego ustawienia rozszerzenia"
+    },
+    "customLabels": {
+        "message": "Niestandardowe etykiety",
+        "description": "Etykieta dla sekcji niestandardowych etykiet"
+    },
+    "adLabels": {
+        "message": "Treści sponsorowane",
+        "description": "Etykieta dla pola tekstowego treści sponsorowanuych"
+    },
+    "aiLabels": {
+        "message": "Treści AI",
+        "description": "Etykieta dla pola tekstowego treści generowanych przez AI"
+    }
+}

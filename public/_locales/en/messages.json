@@ -1,0 +1,82 @@
+{
+    "appName": {
+        "message": "Facebook Ad and AI Blocker",
+        "description": "Application name"
+    },
+    "appDescription": {
+        "message": "This extension allows to remove or change transparency of any website element on the fly.",
+        "description": "Extension description displayed in web store"
+    },
+    "enabled": {
+        "message": "Enabled",
+        "description": "Label for the enabled checkbox"
+    },
+    "hideSponsoredPosts": {
+        "message": "Hide sponsored content",
+        "description": "Label for the hide sponsored content checkbox"
+    },
+    "hideAiGeneratedPosts": {
+        "message": "Hide AI-generated content",
+        "description": "Label for the hide AI-generated content checkbox"
+    },
+    "scrollThrottle": {
+        "message": "Scroll throttle",
+        "description": "Label for the scroll throttle slider"
+    },
+    "enableInSections": {
+        "message": "Enable blocking in",
+        "description": "Label for enable per section"
+    },
+    "newsFeed": {
+        "message": "News Feed",
+        "description": "Label for the news feed checkbox"
+    },
+    "search": {
+        "message": "Search",
+        "description": "Label for the search checkbox"
+    },
+    "groups": {
+        "message": "Groups",
+        "description": "Label for the groups checkbox"
+    },
+    "reels": {
+        "message": "Reels",
+        "description": "Label for the reels checkbox"
+    },
+    "currentSessionBlocked": {
+        "message": "Blocked in current session",
+        "description": "Label for the current session header"
+    },
+    "totalBlocked": {
+        "message": "Blocked total",
+        "description": "Label for the total header"
+    },
+    "aiGeneratedItems": {
+        "message": "AI content",
+        "description": "Label for the blocked AI-generated posts count"
+    },
+    "sponsoredItems": {
+        "message": "Sponsored ads",
+        "description": "Label for the blocked sponsored posts count"
+    },
+    "settings": {
+        "message": "Settings",
+        "description": "Label for the button opening extension settings"
+    },
+    "back": {
+        "message": "Back",
+        "description": "Label for the button closing extension settings"
+    },
+    "customLabels": {
+        "message": "Custom labels",
+        "description": "Label for custom labels section"
+    },
+    "adLabels": {
+        "message": "Ad labels",
+        "description": "Label for sponsored labels text field"
+    },
+    "aiLabels": {
+        "message": "AI labels",
+        "description": "Label for ai content labels text field"
+    }
+}

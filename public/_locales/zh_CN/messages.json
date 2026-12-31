@@ -1,0 +1,82 @@
+{
+    "appName": {
+        "message": "Facebook Ad and AI Blocker",
+        "description": "应用名称"
+    },
+    "appDescription": {
+        "message": "此扩展程序可让您即时移除任意网站元素或更改其透明度。",
+        "description": "在网上应用店中显示的扩展程序说明"
+    },
+    "enabled": {
+        "message": "已启用",
+        "description": "启用复选框的标签"
+    },
+    "hideSponsoredPosts": {
+        "message": "隐藏赞助内容",
+        "description": "“隐藏赞助内容”复选框的标签"
+    },
+    "hideAiGeneratedPosts": {
+        "message": "隐藏 AI 生成的内容",
+        "description": "“隐藏 AI 生成的内容”复选框的标签"
+    },
+    "scrollThrottle": {
+        "message": "滚动节流",
+        "description": "滚动节流滑块的标签"
+    },
+    "enableInSections": {
+        "message": "在以下版块启用拦截",
+        "description": "按版块启用的标签"
+    },
+    "newsFeed": {
+        "message": "动态消息",
+        "description": "动态消息复选框的标签"
+    },
+    "search": {
+        "message": "搜索",
+        "description": "搜索复选框的标签"
+    },
+    "groups": {
+        "message": "小组",
+        "description": "小组复选框的标签"
+    },
+    "reels": {
+        "message": "Reels 短视频",
+        "description": "Reels 复选框的标签"
+    },
+    "currentSessionBlocked": {
+        "message": "本次会话已拦截",
+        "description": "当前会话标题的标签"
+    },
+    "totalBlocked": {
+        "message": "累计拦截",
+        "description": "总计标题的标签"
+    },
+    "aiGeneratedItems": {
+        "message": "AI 内容",
+        "description": "已拦截的 AI 生成帖子数量的标签"
+    },
+    "sponsoredItems": {
+        "message": "赞助广告",
+        "description": "已拦截的赞助帖子数量的标签"
+    },
+    "settings": {
+        "message": "设置",
+        "description": "打开扩展程序设置的按钮标签"
+    },
+    "back": {
+        "message": "返回",
+        "description": "关闭扩展程序设置的按钮标签"
+    },
+    "customLabels": {
+        "message": "自定义标识",
+        "description": "自定义标识版块的标签"
+    },
+    "adLabels": {
+        "message": "广告标识",
+        "description": "赞助内容标识文本框的标签"
+    },
+    "aiLabels": {
+        "message": "AI 标识",
+        "description": "AI 内容标识文本框的标签"
+    }
+}

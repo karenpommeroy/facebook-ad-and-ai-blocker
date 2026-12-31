@@ -1,0 +1,82 @@
+{
+    "appName": {
+        "message": "Facebook Ad and AI Blocker",
+        "description": "اسم التطبيق"
+    },
+    "appDescription": {
+        "message": "تتيح لك هذه الإضافة إزالة أي عنصر في أي موقع ويب أو تغيير شفافيته على الفور.",
+        "description": "وصف الإضافة المعروض في متجر الويب"
+    },
+    "enabled": {
+        "message": "مفعّل",
+        "description": "تسمية خانة اختيار التفعيل"
+    },
+    "hideSponsoredPosts": {
+        "message": "إخفاء المحتوى المموَّل",
+        "description": "تسمية خانة اختيار إخفاء المحتوى المموَّل"
+    },
+    "hideAiGeneratedPosts": {
+        "message": "إخفاء المحتوى المُنشأ بالذكاء الاصطناعي",
+        "description": "تسمية خانة اختيار إخفاء المحتوى المُنشأ بالذكاء الاصطناعي"
+    },
+    "scrollThrottle": {
+        "message": "تقييد معدل التمرير",
+        "description": "تسمية شريط تمرير تقييد معدل التمرير"
+    },
+    "enableInSections": {
+        "message": "تفعيل الحظر في",
+        "description": "تسمية التفعيل لكل قسم"
+    },
+    "newsFeed": {
+        "message": "آخر الأخبار",
+        "description": "تسمية خانة اختيار آخر الأخبار"
+    },
+    "search": {
+        "message": "البحث",
+        "description": "تسمية خانة اختيار البحث"
+    },
+    "groups": {
+        "message": "المجموعات",
+        "description": "تسمية خانة اختيار المجموعات"
+    },
+    "reels": {
+        "message": "ريلز",
+        "description": "تسمية خانة اختيار ريلز"
+    },
+    "currentSessionBlocked": {
+        "message": "المحظور في الجلسة الحالية",
+        "description": "تسمية عنوان الجلسة الحالية"
+    },
+    "totalBlocked": {
+        "message": "إجمالي المحظور",
+        "description": "تسمية عنوان الإجمالي"
+    },
+    "aiGeneratedItems": {
+        "message": "محتوى الذكاء الاصطناعي",
+        "description": "تسمية عدد المنشورات المحظورة المُنشأة بالذكاء الاصطناعي"
+    },
+    "sponsoredItems": {
+        "message": "الإعلانات المموَّلة",
+        "description": "تسمية عدد المنشورات المموَّلة المحظورة"
+    },
+    "settings": {
+        "message": "الإعدادات",
+        "description": "تسمية زر فتح إعدادات الإضافة"
+    },
+    "back": {
+        "message": "رجوع",
+        "description": "تسمية زر إغلاق إعدادات الإضافة"
+    },
+    "customLabels": {
+        "message": "تسميات مخصصة",
+        "description": "تسمية قسم التسميات المخصصة"
+    },
+    "adLabels": {
+        "message": "تسميات الإعلانات",
+        "description": "تسمية حقل نص تسميات المحتوى المموَّل"
+    },
+    "aiLabels": {
+        "message": "تسميات الذكاء الاصطناعي",
+        "description": "تسمية حقل نص تسميات محتوى الذكاء الاصطناعي"
+    }
+}

@@ -1,0 +1,82 @@
+{
+    "appName": {
+        "message": "Facebook 廣告封鎖器",
+        "description": "應用程式名稱"
+    },
+    "appDescription": {
+        "message": "此擴充功能可讓您即時移除任何網站元素或變更其透明度。",
+        "description": "在線上應用程式商店中顯示的擴充功能說明"
+    },
+    "enabled": {
+        "message": "已啟用",
+        "description": "啟用核取方塊的標籤"
+    },
+    "hideSponsoredPosts": {
+        "message": "隱藏贊助內容",
+        "description": "「隱藏贊助內容」核取方塊的標籤"
+    },
+    "hideAiGeneratedPosts": {
+        "message": "隱藏 AI 生成內容",
+        "description": "「隱藏 AI 生成內容」核取方塊的標籤"
+    },
+    "scrollThrottle": {
+        "message": "捲動節流",
+        "description": "捲動節流滑桿的標籤"
+    },
+    "enableInSections": {
+        "message": "在下列區塊啟用封鎖",
+        "description": "依區塊啟用的標籤"
+    },
+    "newsFeed": {
+        "message": "動態消息",
+        "description": "動態消息核取方塊的標籤"
+    },
+    "search": {
+        "message": "搜尋",
+        "description": "搜尋核取方塊的標籤"
+    },
+    "groups": {
+        "message": "社團",
+        "description": "社團核取方塊的標籤"
+    },
+    "reels": {
+        "message": "Reels 連續短片",
+        "description": "Reels 核取方塊的標籤"
+    },
+    "currentSessionBlocked": {
+        "message": "本次工作階段已封鎖",
+        "description": "目前工作階段標題的標籤"
+    },
+    "totalBlocked": {
+        "message": "累計封鎖",
+        "description": "總計標題的標籤"
+    },
+    "aiGeneratedItems": {
+        "message": "AI 內容",
+        "description": "已封鎖的 AI 生成貼文數量標籤"
+    },
+    "sponsoredItems": {
+        "message": "贊助廣告",
+        "description": "已封鎖的贊助貼文數量標籤"
+    },
+    "settings": {
+        "message": "設定",
+        "description": "開啟擴充功能設定的按鈕標籤"
+    },
+    "back": {
+        "message": "返回",
+        "description": "關閉擴充功能設定的按鈕標籤"
+    },
+    "customLabels": {
+        "message": "自訂標示",
+        "description": "自訂標示區塊的標籤"
+    },
+    "adLabels": {
+        "message": "廣告標示",
+        "description": "贊助內容標示文字欄位的標籤"
+    },
+    "aiLabels": {
+        "message": "AI 標示",
+        "description": "AI 內容標示文字欄位的標籤"
+    }
+}

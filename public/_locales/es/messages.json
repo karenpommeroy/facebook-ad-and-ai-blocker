@@ -1,0 +1,82 @@
+{
+    "appName": {
+        "message": "Facebook Ad and AI Blocker",
+        "description": "Nombre de la aplicación"
+    },
+    "appDescription": {
+        "message": "Esta extensión permite eliminar o cambiar sobre la marcha la transparencia de cualquier elemento de un sitio web.",
+        "description": "Descripción de la extensión que se muestra en la tienda web"
+    },
+    "enabled": {
+        "message": "Activado",
+        "description": "Etiqueta de la casilla de activación"
+    },
+    "hideSponsoredPosts": {
+        "message": "Ocultar contenido patrocinado",
+        "description": "Etiqueta de la casilla para ocultar el contenido patrocinado"
+    },
+    "hideAiGeneratedPosts": {
+        "message": "Ocultar contenido generado por IA",
+        "description": "Etiqueta de la casilla para ocultar el contenido generado por IA"
+    },
+    "scrollThrottle": {
+        "message": "Limitación del desplazamiento",
+        "description": "Etiqueta del control deslizante de limitación del desplazamiento"
+    },
+    "enableInSections": {
+        "message": "Activar el bloqueo en",
+        "description": "Etiqueta de la activación por sección"
+    },
+    "newsFeed": {
+        "message": "Feed de noticias",
+        "description": "Etiqueta de la casilla del feed de noticias"
+    },
+    "search": {
+        "message": "Búsqueda",
+        "description": "Etiqueta de la casilla de búsqueda"
+    },
+    "groups": {
+        "message": "Grupos",
+        "description": "Etiqueta de la casilla de grupos"
+    },
+    "reels": {
+        "message": "Reels",
+        "description": "Etiqueta de la casilla de reels"
+    },
+    "currentSessionBlocked": {
+        "message": "Bloqueados en la sesión actual",
+        "description": "Etiqueta del encabezado de la sesión actual"
+    },
+    "totalBlocked": {
+        "message": "Total bloqueado",
+        "description": "Etiqueta del encabezado del total"
+    },
+    "aiGeneratedItems": {
+        "message": "Contenido de IA",
+        "description": "Etiqueta del recuento de publicaciones generadas por IA bloqueadas"
+    },
+    "sponsoredItems": {
+        "message": "Anuncios patrocinados",
+        "description": "Etiqueta del recuento de publicaciones patrocinadas bloqueadas"
+    },
+    "settings": {
+        "message": "Configuración",
+        "description": "Etiqueta del botón que abre la configuración de la extensión"
+    },
+    "back": {
+        "message": "Atrás",
+        "description": "Etiqueta del botón que cierra la configuración de la extensión"
+    },
+    "customLabels": {
+        "message": "Etiquetas personalizadas",
+        "description": "Etiqueta de la sección de etiquetas personalizadas"
+    },
+    "adLabels": {
+        "message": "Etiquetas de anuncios",
+        "description": "Etiqueta del campo de texto de las etiquetas de contenido patrocinado"
+    },
+    "aiLabels": {
+        "message": "Etiquetas de IA",
+        "description": "Etiqueta del campo de texto de las etiquetas de contenido de IA"
+    }
+}
