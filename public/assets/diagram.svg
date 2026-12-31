@@ -1,1 +1,130 @@
-<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 658.75 160" width="658.75" height="160" id="mba3b7a__root" data-diagram-type="ascii"><style>.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-note .m-label{fill:var(--m-note-text)}.mercat .t-label{font-size:13px;font-weight:500}#mba3b7a__root{--m-text:#1f1f1f;--m-line:#80868b;--m-note-text:#1f1f1f}#mba3b7a__root.dark{--m-text:#e3e3e3;--m-line:#ababab;--m-note-text:#e3e3e3}#mba3b7a__root .bus-line{fill:none;stroke:var(--m-line);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:round}#mba3b7a__root .annotation-text{fill:var(--m-text);font-size:13px;font-weight:500;white-space:pre}#mba3b7a__root text{font-family:Google Sans Mono, Roboto Mono, monospace}</style><g class="mercat mercat-ascii"><g class="m-edge" id="mba3b7a__edge__pt__a0__0" data-role="connector"><line x1="15" y1="25" x2="32" y2="25" class="m-path bus-line"/></g><g class="m-edge" id="mba3b7a__edge__pt__a2__0" data-role="connector"><line x1="15" y1="47" x2="32" y2="47" class="m-path bus-line"/></g><g class="m-edge" id="mba3b7a__edge__pt__a4__0" data-role="connector"><line x1="15" y1="69" x2="32" y2="69" class="m-path bus-line"/></g><g class="m-edge" id="mba3b7a__edge__pt__a6__0" data-role="connector"><line x1="15" y1="91" x2="32" y2="91" class="m-path bus-line"/></g><g class="m-edge" id="mba3b7a__edge__pt__a8__0" data-role="connector"><line x1="15" y1="113" x2="32" y2="113" class="m-path bus-line"/></g><g class="m-edge" id="mba3b7a__edge__pt__a10__0" data-role="connector"><line x1="15" y1="135" x2="32" y2="135" class="m-path bus-line"/></g><g class="m-edge" id="mba3b7a__edge__pt__pt__0" data-role="connector"><line x1="15" y1="25" x2="15" y2="135" class="m-path bus-line"/></g><g class="m-node m-note" id="mba3b7a__note__a0" data-role="annotation"><text x="44.75" y="25" class="m-label t-label annotation-text" text-anchor="start">manifest.json</text></g><g class="m-node m-note" id="mba3b7a__note__a1" data-role="annotation"><text x="214.75" y="25" class="m-label t-label annotation-text" text-anchor="start"># Extension configuration and permissions (Manifest V3)</text></g><g class="m-node m-note" id="mba3b7a__note__a2" data-role="annotation"><text x="44.75" y="47" class="m-label t-label annotation-text" text-anchor="start">popup.html</text></g><g class="m-node m-note" id="mba3b7a__note__a3" data-role="annotation"><text x="214.75" y="47" class="m-label t-label annotation-text" text-anchor="start"># Extension popup user interface</text></g><g class="m-node m-note" id="mba3b7a__note__a4" data-role="annotation"><text x="44.75" y="69" class="m-label t-label annotation-text" text-anchor="start">popup.js</text></g><g class="m-node m-note" id="mba3b7a__note__a5" data-role="annotation"><text x="214.75" y="69" class="m-label t-label annotation-text" text-anchor="start"># Logic for the popup interface</text></g><g class="m-node m-note" id="mba3b7a__note__a6" data-role="annotation"><text x="44.75" y="91" class="m-label t-label annotation-text" text-anchor="start">content.js</text></g><g class="m-node m-note" id="mba3b7a__note__a7" data-role="annotation"><text x="214.75" y="91" class="m-label t-label annotation-text" text-anchor="start"># Script injected into web pages (if applicable)</text></g><g class="m-node m-note" id="mba3b7a__note__a8" data-role="annotation"><text x="44.75" y="113" class="m-label t-label annotation-text" text-anchor="start">background.js</text></g><g class="m-node m-note" id="mba3b7a__note__a9" data-role="annotation"><text x="214.75" y="113" class="m-label t-label annotation-text" text-anchor="start"># Background service worker (if applicable)</text></g><g class="m-node m-note" id="mba3b7a__note__a10" data-role="annotation"><text x="44.75" y="135" class="m-label t-label annotation-text" text-anchor="start">icons/</text></g><g class="m-node m-note" id="mba3b7a__note__a11" data-role="annotation"><text x="214.75" y="135" class="m-label t-label annotation-text" text-anchor="start"># Extension icons (16x16, 48x48, 128x128)</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1016" width="700" height="1016" xmlns:c2pa="http://c2pa.org/manifest">
+<style>svg{--bg:#fff;--fg:#1f2328;--mut:#656d76;--line:#afb8c1;--dir:#0969da}@media(prefers-color-scheme:dark){svg{--bg:#0d1117;--fg:#e6edf3;--mut:#8d96a0;--line:#484f58;--dir:#58a6ff}}text{font:13px ui-monospace,Menlo,Consolas,monospace;fill:var(--fg)}.d{fill:var(--dir);font-weight:700}.c{fill:var(--mut)}path{stroke:var(--line);fill:none}rect{fill:var(--bg)}</style>
+<rect width="100%" height="100%" rx="8"/>
+<text x="20" y="30" class="d">facebook-ad-and-ai-blocker/</text>
+<path d="M25 34V48H42"/>
+<text x="46" y="52" class="d">public/</text>
+<text x="390" y="52" class="c"># Static files, copied to dist/</text>
+<path d="M51 56V70H68"/>
+<text x="72" y="74" class="d">_locales/</text>
+<text x="390" y="74" class="c"># messages.json per language</text>
+<path d="M77 78V92H94"/>
+<text x="98" y="96">ar de en es fr hi it pl zh_CN zh_TW</text>
+<path d="M51 56V114H68"/>
+<text x="72" y="118" class="d">assets/</text>
+<path d="M77 122V136H94"/>
+<text x="98" y="140">diagram.svg</text>
+<text x="390" y="140" class="c"># Project structure diagram</text>
+<path d="M77 122V158H94"/>
+<text x="98" y="162">icon_enabled.png, icon_disabled.png</text>
+<text x="390" y="162" class="c"># Extension icons</text>
+<path d="M77 122V180H94"/>
+<text x="98" y="184">screenshot1.png … screenshot4.png</text>
+<text x="390" y="184" class="c"># README images</text>
+<path d="M51 56V202H68"/>
+<text x="72" y="206">manifest.json</text>
+<text x="390" y="206" class="c"># Manifest V3 configuration</text>
+<path d="M51 56V224H68"/>
+<text x="72" y="228">popup.html</text>
+<text x="390" y="228" class="c"># Popup page</text>
+<path d="M25 34V246H42"/>
+<text x="46" y="250" class="d">src/</text>
+<path d="M51 254V268H68"/>
+<text x="72" y="272" class="d">@types/</text>
+<path d="M77 276V290H94"/>
+<text x="98" y="294">globals.d.ts</text>
+<text x="390" y="294" class="c"># Global type declarations</text>
+<path d="M77 276V312H94"/>
+<text x="98" y="316">stylus.d.ts</text>
+<text x="390" y="316" class="c"># Stylus module types</text>
+<path d="M51 254V334H68"/>
+<text x="72" y="338" class="d">background/</text>
+<path d="M77 342V356H94"/>
+<text x="98" y="360">index.ts</text>
+<text x="390" y="360" class="c"># Service worker</text>
+<path d="M51 254V378H68"/>
+<text x="72" y="382" class="d">content/</text>
+<path d="M77 386V400H94"/>
+<text x="98" y="404">index.ts</text>
+<text x="390" y="404" class="c"># Content script entry</text>
+<path d="M77 386V422H94"/>
+<text x="98" y="426">AppController.ts</text>
+<text x="390" y="426" class="c"># Detects and hides content</text>
+<path d="M51 254V444H68"/>
+<text x="72" y="448" class="d">popup/</text>
+<text x="390" y="448" class="c"># React + MUI interface</text>
+<path d="M77 452V466H94"/>
+<text x="98" y="470">index.tsx</text>
+<text x="390" y="470" class="c"># Popup entry</text>
+<path d="M77 452V488H94"/>
+<text x="98" y="492">App.tsx</text>
+<text x="390" y="492" class="c"># Theme and store providers</text>
+<path d="M77 452V510H94"/>
+<text x="98" y="514">Popup.tsx, Popup.styl</text>
+<text x="390" y="514" class="c"># Popup shell</text>
+<path d="M77 452V532H94"/>
+<text x="98" y="536">Main.tsx, Main.styl</text>
+<text x="390" y="536" class="c"># Statistics view</text>
+<path d="M77 452V554H94"/>
+<text x="98" y="558">Settings.tsx, Settings.styl</text>
+<text x="390" y="558" class="c"># Settings view</text>
+<path d="M77 452V576H94"/>
+<text x="98" y="580">GlobalStoreProvider.tsx</text>
+<text x="390" y="580" class="c"># React context for state</text>
+<path d="M77 452V598H94"/>
+<text x="98" y="602">OptionsStoreProvider.tsx</text>
+<text x="390" y="602" class="c"># React context for options</text>
+<path d="M51 254V620H68"/>
+<text x="72" y="624" class="d">shared/</text>
+<path d="M77 628V642H94"/>
+<text x="98" y="646">DefaultLabels.ts</text>
+<text x="390" y="646" class="c"># Labels per language</text>
+<path d="M77 628V664H94"/>
+<text x="98" y="668">GlobalStore.ts</text>
+<text x="390" y="668" class="c"># Runtime state and counters</text>
+<path d="M77 628V686H94"/>
+<text x="98" y="690">Interfaces.ts</text>
+<text x="390" y="690" class="c"># Shared types and enums</text>
+<path d="M77 628V708H94"/>
+<text x="98" y="712">Options.ts</text>
+<text x="390" y="712" class="c"># Option defaults and storage</text>
+<path d="M77 628V730H94"/>
+<text x="98" y="734">OptionsStore.ts</text>
+<text x="390" y="734" class="c"># Observable options store</text>
+<path d="M77 628V752H94"/>
+<text x="98" y="756">Selectors.ts</text>
+<text x="390" y="756" class="c"># XPath and CSS selectors</text>
+<path d="M77 628V774H94"/>
+<text x="98" y="778">Utils.ts</text>
+<text x="390" y="778" class="c"># DOM, throttle and debounce helpers</text>
+<path d="M25 34V796H42"/>
+<text x="46" y="800">.editorconfig</text>
+<text x="390" y="800" class="c"># Editor settings</text>
+<path d="M25 34V818H42"/>
+<text x="46" y="822">.gitattributes</text>
+<text x="390" y="822" class="c"># Git attributes</text>
+<path d="M25 34V840H42"/>
+<text x="46" y="844">.gitignore</text>
+<text x="390" y="844" class="c"># Ignored files</text>
+<path d="M25 34V862H42"/>
+<text x="46" y="866">.yarnrc.yml</text>
+<text x="390" y="866" class="c"># Yarn configuration</text>
+<path d="M25 34V884H42"/>
+<text x="46" y="888">LICENSE</text>
+<text x="390" y="888" class="c"># MIT</text>
+<path d="M25 34V906H42"/>
+<text x="46" y="910">README.md</text>
+<text x="390" y="910" class="c"># Documentation</text>
+<path d="M25 34V928H42"/>
+<text x="46" y="932">package.json</text>
+<text x="390" y="932" class="c"># Scripts and dependencies</text>
+<path d="M25 34V950H42"/>
+<text x="46" y="954">tsconfig.json</text>
+<text x="390" y="954" class="c"># TypeScript configuration</text>
+<path d="M25 34V972H42"/>
+<text x="46" y="976">webpack.config.ts</text>
+<text x="390" y="976" class="c"># Builds popup, content, background</text>
+<path d="M25 34V994H42"/>
+<text x="46" y="998">yarn.lock</text>
+<text x="390" y="998" class="c"># Locked dependency versions</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5M2Y5OTA5Ni0yYmQ3LTQyZTEtYTEwZC1iMWEwYmUwOGQ5NDIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNuFIwCQkO5UQ0h/kvBOGe8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmMjdkNTViNi02MGU2LTQxMjMtOGRiMy0zNDEwOTRkNzllYWVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNonHXpQ1iVei1kd9xpDCRDdgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgglle67KXY0IxE+G5XqIsRQoI6m7lt8I5XLpswUXkmit2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPsFgc0Hz632JXCrRSoAo/wAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICujY5bJnli4GKvGoR7nVzRXyQIJ4n0QCG4CI+qi04TdZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRelZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjkzZjk5MDk2LTJiZDctNDJlMS1hMTBkLWIxYTBiZTA4ZDk0Mi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmM2YTNlNDYzLTc3YjYtNDkyYS1hMzBkLTNhY2MwOGNjMTUyOXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCWV7rspdjQjET4bleoixFCgjqbuW3wjlcumzBReSaK3aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggjGW+8FfrfCvaTHZgaeYNLZlBuwk5MwhZSyY+YResLEWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggl4LOkuzyZrLPDnHc41bDswJAHtR4gxMk/DXioaEeQ1t0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGQHD5ebcrMX5AeCdR69fdDkS3JKVUGALIx3fREnAicSYOcBUUQs60SU2q2cCL9bOPtDBQtQI1G8KnHES1ilE/s=</c2pa:manifest></metadata></svg>
