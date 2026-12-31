@@ -4,7 +4,7 @@
         "description": "Name der Anwendung"
     },
     "appDescription": {
-        "message": "Mit dieser Erweiterung kann jedes Element einer Website im Handumdrehen entfernt oder seine Transparenz geändert werden.",
+        "message": "Mit dieser Erweiterung lassen sich Werbung sowie gesponserte und KI-generierte Inhalte auf Facebook ausblenden.",
         "description": "Beschreibung der Erweiterung, die im Web Store angezeigt wird"
     },
     "enabled": {

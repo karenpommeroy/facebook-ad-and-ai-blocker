@@ -4,7 +4,7 @@
         "description": "Nom de l'application"
     },
     "appDescription": {
-        "message": "Cette extension permet de supprimer ou de modifier à la volée la transparence de n'importe quel élément d'un site web.",
+        "message": "Cette extension permet de masquer les publicités, le contenu sponsorisé et le contenu généré par l'IA sur Facebook.",
         "description": "Description de l'extension affichée dans la boutique en ligne"
     },
     "enabled": {

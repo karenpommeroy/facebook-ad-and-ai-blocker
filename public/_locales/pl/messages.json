@@ -4,7 +4,7 @@
         "description":"Nazwa aplikacji wyświetlana w Web Store"
     },
     "appDescription": {
-        "message": "Rozszerzenie pozwala w łatwy sposób usunąć lub zmienić przezroczystość dowolnego elementu na stronie.",
+        "message": "To rozszerzenie pozwala ukrywać reklamy oraz treści sponsorowane i generowane przez AI na Facebooku.",
         "description":"Opis aplikacji wyświetlany w Web Store"
     },
     "enabled": {

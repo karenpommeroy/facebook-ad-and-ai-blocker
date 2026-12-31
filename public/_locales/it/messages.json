@@ -4,7 +4,7 @@
         "description": "Nome dell'applicazione"
     },
     "appDescription": {
-        "message": "Questa estensione consente di rimuovere o modificare al volo la trasparenza di qualsiasi elemento di un sito web.",
+        "message": "Questa estensione consente di nascondere annunci, contenuti sponsorizzati e contenuti generati dall'IA su Facebook.",
         "description": "Descrizione dell'estensione mostrata nel web store"
     },
     "enabled": {

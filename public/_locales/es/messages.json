@@ -4,7 +4,7 @@
         "description": "Nombre de la aplicación"
     },
     "appDescription": {
-        "message": "Esta extensión permite eliminar o cambiar sobre la marcha la transparencia de cualquier elemento de un sitio web.",
+        "message": "Esta extensión permite ocultar anuncios, contenido patrocinado y contenido generado por IA en Facebook.",
         "description": "Descripción de la extensión que se muestra en la tienda web"
     },
     "enabled": {

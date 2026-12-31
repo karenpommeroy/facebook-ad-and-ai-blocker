@@ -4,7 +4,7 @@
         "description": "Application name"
     },
     "appDescription": {
-        "message": "This extension allows to remove or change transparency of any website element on the fly.",
+        "message": "This extension allows to hide ads, sponsored and AI generated content on Facebook.",
         "description": "Extension description displayed in web store"
     },
     "enabled": {
