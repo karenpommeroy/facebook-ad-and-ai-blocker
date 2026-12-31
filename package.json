@@ -1,6 +1,7 @@
 {
   "name": "facebook-ad-and-ai-blocker",
   "description": "Browser extension that blocks ads, sponsored content and AI generated content on Facebook.",
+  "version": "1.0.0",
   "author": {
     "name": "Karen Pommeroy",
     "email": "mkarpins@gmail.com"
